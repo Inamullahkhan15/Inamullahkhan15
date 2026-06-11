@@ -100,10 +100,10 @@ I'm committed to continuous learning and staying updated with the latest industr
 ## 🔗 Let's Connect
 
 **Find me on:**
-- 💼 **Upwork**: [Inamullah Khan](https://www.upwork.com/freelancers/~your-upwork-profile) *(Update with your actual Upwork link)*
-- 📧 **Email**: [Your Email] *(Add your email)*
-- 💬 **LinkedIn**: [Your LinkedIn Profile] *(Add your LinkedIn)*
-- 🐦 **Twitter**: [@YourHandle] *(Optional)*
+- 💼 **Upwork**: [Inamullah Khan]
+- 📧 **Email**: inamullah7081@gmail.com
+- 💬 **LinkedIn**: [Inam Ullah Khan](https://www.linkedin.com/in/inam-ullah-khan-ba62a3411/)
+- 🐦 **Twitter**: twitter.com
 
 ---
 
