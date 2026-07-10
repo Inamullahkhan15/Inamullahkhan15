@@ -1,6 +1,6 @@
 # 👋 Hello, I'm Inamullah Khan
 
-🚀 **Android & Flutter Developer** | 💻 **Full-Stack Mobile Enthusiast** | 🎯 **Self-Taught & Freelancer on Upwork**
+🚀 **Android & Flutter Developer** | 💻 **Full-Stack Mobile Enthusiast** 
 
 ---
 
@@ -100,7 +100,6 @@ I'm committed to continuous learning and staying updated with the latest industr
 ## 🔗 Let's Connect
 
 **Find me on:**
-- 💼 **Upwork**: [Inamullah Khan]
 - 📧 **Email**: inamullah7081@gmail.com
 - 💬 **LinkedIn**: [Inam Ullah Khan](https://www.linkedin.com/in/inam-ullah-khan-ba62a3411/)
 - 🐦 **Twitter**: twitter.com
